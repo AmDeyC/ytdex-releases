@@ -12,13 +12,11 @@
 
 <p align="center"><sub>Windows 10 and 11 · 64-bit and 32-bit · free · unofficial</sub></p>
 
-<p align="center"><b>Stable 2.0.0</b> is the <a href="https://github.com/AmDeyC/ytdex-releases/releases/latest">latest release</a>.</p>
+<p align="center"><b>Release 2.0.3</b> is the <a href="https://github.com/AmDeyC/ytdex-releases/releases/latest">latest release</a>.</p>
 
 ## Pre-release
 
-**2.0.1** is a pre-release, not Stable: [v2.0.1](https://github.com/AmDeyC/ytdex-releases/releases/tag/v2.0.1).
-
-About › Updates › Pre-release needs a license key. That channel reads this release. Stable stays on 2.0.0.
+Pre-release builds are `X.Y.Z-dev.N` on this repo. They are not Latest. About › Updates › Pre-release needs a license key. The Release channel stays on the release marked Latest (2.0.3).
 
 ## Features
 - Tabs, Videos and Music modes, and a mini player
