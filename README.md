@@ -12,11 +12,11 @@
 
 <p align="center"><sub>Windows 10 and 11 · 64-bit and 32-bit · free · unofficial</sub></p>
 
-<p align="center"><b>Release 2.0.3</b> is the <a href="https://github.com/AmDeyC/ytdex-releases/releases/latest">latest release</a>.</p>
+<p align="center"><b>Release 2.0.4</b> is the <a href="https://github.com/AmDeyC/ytdex-releases/releases/latest">latest release</a>.</p>
 
 ## Pre-release
 
-Pre-release builds are `X.Y.Z-dev.N` on this repo. They are not Latest. About › Updates › Pre-release needs a license key. The Release channel stays on the release marked Latest (2.0.3).
+Pre-release builds are `X.Y.Z-dev.N` on this repo. They are not Latest. About › Updates › Pre-release needs a license key. The Release channel stays on the release marked Latest (2.0.4).
 
 ## Features
 - Tabs, Videos and Music modes, and a mini player
@@ -28,7 +28,7 @@ Pre-release builds are `X.Y.Z-dev.N` on this repo. They are not Latest. About �
 - Automatic updates
 
 ## Install
-1. Download **YTDex-Setup-&lt;version&gt;.exe** from the [latest release](https://github.com/AmDeyC/ytdex-releases/releases/latest).
+1. Download **YTDex-Setup-<version>.exe** from the [latest release](https://github.com/AmDeyC/ytdex-releases/releases/latest).
 2. Run it. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 
 ## Privacy
