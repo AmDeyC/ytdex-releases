@@ -1,8 +1,73 @@
 {
-  "v": 1,
-  "updatedAt": "2026-11-13T19:16:29.636Z",
-  "active": [
-    "16ed5d03e071e37c5ebc860e8cea7b37461cd736816963b2854751fb513fe626"
+  "v": 3,
+  "updatedAt": "2026-12-26T22:34:23.509Z",
+  "grants": [
+    {
+      "h": "16ed5d03e071e37c5ebc860e8cea7b37461cd736816963b2854751fb513fe626",
+      "scopes": [
+        "adblock",
+        "prerelease",
+        "downloader",
+        "equalizer",
+        "ai",
+        "focus"
+      ],
+      "exp": ""
+    },
+    {
+      "h": "4cb5fae532cab8a2fcbdea547db2e4ef03f5a2039679620fffe6925d56bc88d7",
+      "scopes": [
+        "adblock",
+        "prerelease",
+        "downloader",
+        "equalizer",
+        "ai",
+        "focus"
+      ],
+      "exp": ""
+    },
+    {
+      "h": "a788ed3104098155950034be2db860b034d7baccf821bc5c8b3dd82150b28e47",
+      "scopes": [
+        "adblock"
+      ],
+      "exp": ""
+    },
+    {
+      "h": "7b4156adc92176805195dee47ef86d2247e3c001354251ed161d7b0ee17c9b56",
+      "scopes": [
+        "prerelease"
+      ],
+      "exp": ""
+    },
+    {
+      "h": "e40c151a73a5cde48fbcdd075711dc0e501bcfca85221f74e3aa28a352dd2c87",
+      "scopes": [
+        "downloader"
+      ],
+      "exp": ""
+    },
+    {
+      "h": "586b1e9946683b92a956e7b5c23eac89934de441d6134c5494f5fc6f7aea465d",
+      "scopes": [
+        "equalizer"
+      ],
+      "exp": ""
+    },
+    {
+      "h": "0bf82ac4ee89b92057489730f5c4030f57d47a376561d6521475dbd42f73a8a0",
+      "scopes": [
+        "ai"
+      ],
+      "exp": ""
+    },
+    {
+      "h": "c4e80204887d93cf9b76e3a95ba6eed7a16a9db64559c044e4c6906848c0a20c",
+      "scopes": [
+        "focus"
+      ],
+      "exp": ""
+    }
   ],
-  "signature": "lUzrn5D1kWDkW5QhI8eZD0ZBDJrTaYddPVAQYElotWOKGGsoRCf2/lOS+Boc2ygE+oYRdxr6rMrnRLUZ0f54DA=="
+  "signature": "Q4+oJL+2fvTXoVMFIWAru+URyF2S/dLX1NcL4orMGeBtCBVqD32z+TY1Q4zqPEE+On5PEelCFmTFCZKTnW2SCg=="
 }
