@@ -7,12 +7,12 @@
 <p align="center">YouTube &amp; YouTube Music for Windows — fast, focused, and distraction-free.</p>
 
 <p align="center">
-  <a href="https://github.com/AmDeyC/ytdex-releases/releases/latest"><img src="assets/download-button.svg" width="320" alt="Download YTDex for Windows"></a>
+  <a href="https://github.com/AmDeyC/ytdex-windows/releases/latest"><img src="assets/download-button.svg" width="320" alt="Download YTDex for Windows"></a>
 </p>
 
 <p align="center"><sub>Windows 10 &amp; 11 · 64-bit &amp; 32-bit · Free · No telemetry · Unofficial</sub></p>
 
-<p align="center"><a href="https://github.com/AmDeyC/ytdex-releases/releases">All Releases</a></p>
+<p align="center"><a href="https://github.com/AmDeyC/ytdex-windows/releases">All Releases</a></p>
 
 ## Why YTDex?
 
@@ -53,7 +53,7 @@ YTDex works free without a license. Optional single-feature or all-in-one keys u
 
 ## Install in Seconds
 
-1. Download `YTDex-Setup-<version>.exe` from the [Latest Release](https://github.com/AmDeyC/ytdex-releases/releases/latest). One combined installer automatically picks 64-bit or 32-bit. Standalone `-x64` and `-x86` installers are also included.
+1. Download `YTDex-Setup-<version>.exe` from the [Latest Release](https://github.com/AmDeyC/ytdex-windows/releases/latest). One combined installer automatically picks 64-bit or 32-bit. Standalone `-x64` and `-x86` installers are also included.
 2. Optional integrity check: compare the file with `SHA256SUMS.txt`.
 
 ```powershell
@@ -79,6 +79,6 @@ Zero accounts, zero analytics, zero telemetry. Google sign-in happens on Google'
 
 ## Support & Credits
 
-Export diagnostics via **Help › Logs & health** and open an [issue](https://github.com/AmDeyC/ytdex-releases/issues).
+Export diagnostics via **Help › Logs & health** and open an [issue](https://github.com/AmDeyC/ytdex-windows/issues).
 
 Based on **Mike Pruett**'s [original desktop app](https://github.com/mikepruett3/youtube-desktop). YTDex is unofficial and is not affiliated with any video or music service.
